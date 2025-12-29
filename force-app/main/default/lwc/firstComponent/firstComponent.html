@@ -1,0 +1,28 @@
+<template>
+    <lightning-card title="Two way data binding">
+        <div class="slds-m-around_xx-small">
+        <lightning-input type="text" 
+        label="Enter couse name" 
+        onkeyup={changHandler}>
+    </lightning-input>
+        <div>{FullName} is course name is {title}</div>
+    </div>
+    </lightning-card>
+
+    <lightning-card title="@track property">
+        <div class="slds-m-around_xx-small">
+        <lightning-input type="text" 
+        label="Enter city name" 
+        onkeyup={trackHandler}>
+    </lightning-input>
+        <div>{address.city} is my city</div>
+    </div>
+    </lightning-card>
+
+    <lightning-card title="getter property">
+        <div class="slds-m-around_xx-small">
+        <div> This is my first user {firstuser} </div>
+        <div>Mutiplication of the two number is {multiplication}</div>
+    </div>
+    </lightning-card>
+</template>

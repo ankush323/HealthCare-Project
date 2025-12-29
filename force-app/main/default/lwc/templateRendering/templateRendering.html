@@ -1,0 +1,28 @@
+<template>
+    <lightning-card title="Rendering method">
+        <div class="slds-m-around_xx-small">
+            <lightning-button variant="success" 
+            label="Success" 
+            title="Successful action"
+            onclick={handleClick}
+             class="slds-m-left_x-small">
+             </lightning-button>
+             <template if:true={isVisible}>
+                <div>Welcome to rendering method</div>
+             </template>
+           
+            <template if:false={isVisible}>
+                <div>we cant see the page clik on the button</div>
+             </template>
+            
+    </div>
+    </lightning-card>
+    <lightning-input type="text" 
+    label="Enter city name" 
+    onkeyup={changeHandler}>
+   </lightning-input> 
+   
+   <template if:true={hellomethod}>
+    <div>Hurry hello Ankush How are you </div>
+   </template>
+</template>

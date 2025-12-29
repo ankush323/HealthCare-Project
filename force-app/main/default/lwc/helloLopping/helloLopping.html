@@ -1,0 +1,43 @@
+<template>
+    <lightning-card title="lopping in lwc">
+    <div class="slds-m-around_xx-small">
+        <template for:each={carList} for:item="car">
+            
+            <ul class="slds-list_dotted" key={car}>
+                <li>{car}</li>
+            </ul>
+        </template>
+    </div>
+    </lightning-card>
+    <lightning-card title="iterator">
+        <div class="slds-m-around_xx-small">
+            <template iterator:ceo={ceoList}>
+                <div key={ceo.value.id}>
+                    <ul class="slds-has-dividers_around-space">
+                        <template if:true={ceo.first}>
+                            <div class="slds-box slds-theme_shade">
+                               <strong>
+                                List of the top company COE's
+                               </strong>
+                            </div>
+                        </template>
+                        <li class="slds-item">
+                            <strong>{ceo.value.company}</strong>
+                                    {ceo.value.name}
+                        </li>
+                        <template if:true={ceo.last}>
+                            <div class="slds-box slds-theme_shade">
+                               <strong>
+                                Thanks
+                               </strong>
+                            </div>
+                            </template>
+            
+                    </ul>
+                </div>
+                
+            </template>
+        </div>
+
+    </lightning-card>
+</template>
